@@ -20,7 +20,7 @@ By default, collections are added as private community raw datasets in the 🤗 
 
    The issues are sorted by priority depending on their license, size, among other criteria.
 
-   In each Issue page, you can find detailed information of the collection, such as the identifier (UID) and location.
+   In each Issue page, you can find detailed information of the collection, such as its identifier (UID) and location.
 
 1. Create a 🤗 Dataset repository: https://huggingface.co/new-dataset
    - Set Owner: **bigscience**
