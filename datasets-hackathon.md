@@ -16,6 +16,11 @@ By default, collections are added as private community raw datasets in the 🤗 
 
 1. Create a 🤗 Dataset repository: https://huggingface.co/new-dataset
    - Set Owner: **bigscience**
-   - Set Dataset name: the identifier (UID) of the collection
+   - Set Dataset name: the collection identifier (UID)
    - Select **Private**
    - Create dataset
+
+1. Clone the 🤗 Dataset repository:
+   ```shell
+   git clone https://huggingface.co/datasets/bigscience/<collection UID>
+   ```
