@@ -2,6 +2,14 @@
 
 Thank you for participating in the BigScience🌸 Datasets hackathon!
 
+## Setup
+- Create an [account at Hugging Face](https://huggingface.co/login)
+- Request to be added to the [BigScience organization](https://huggingface.co/bigscience)
+
+Install:
+- [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+- [Git LFS](https://git-lfs.github.com/)
+
 ## How-to Guide
 
 ## How to add a Collection
