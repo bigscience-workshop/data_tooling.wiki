@@ -21,6 +21,26 @@ By default, collections are added as private community raw datasets in the 🤗 
    - Create dataset
 
 1. Clone the 🤗 Dataset repository:
+
+   Replace `<collection UID>` with the collection identifier.
    ```shell
    git clone https://huggingface.co/datasets/bigscience/<collection UID>
+   cd <collection UID>
+   ```
+
+1. Initialize Git LFS in the `<collection UID>` directory:
+   ```shell
+   cd <collection UID>
+   git lfs install
+   ```
+
+1. Download the collection to the `<collection UID>` directory.
+
+1. Compress the files, with `gzip` or `zip`.
+
+1. Commit the files and push:
+   ```shell
+   git add .
+   git commit -m "Add dataset"
+   git push
    ```
