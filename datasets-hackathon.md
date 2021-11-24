@@ -16,11 +16,15 @@ Install:
 
 By default, collections are added as private community raw datasets in the 🤗 Hub, under the `bigscience` namespace.
 
-1. Take an unassigned open issue from the [Collections](https://github.com/orgs/bigscience-workshop/projects/2/views/7).
+1. Choose an unassigned open issue from [Collections](https://github.com/orgs/bigscience-workshop/projects/2/views/7).
 
    The issues are sorted by priority depending on their license, size, among other criteria.
 
    In each Issue page, you can find detailed information of the collection, such as its identifier (UID) and location.
+
+1. Self-assign you to that issue.
+
+   In the Issue page, on the right column, under *Assignees*, click **assign yourself**.
 
 1. Create a 🤗 Dataset repository: https://huggingface.co/new-dataset
    - Set Owner: **bigscience**
@@ -43,6 +47,16 @@ By default, collections are added as private community raw datasets in the 🤗 
    ```
 
 1. Download the collection to the `<collection UID>` directory.
+
+   Expected formats are:
+   - TXT
+   - JSON/JSONL
+   - CSV
+   - HTML/XML
+   - WARC
+
+   If you find another format, [create an Issue (labeled as "data format")](https://github.com/bigscience-workshop/data_tooling/issues/new?labels=data+format) to decide whether/how to convert that format.
+   - PDF: this format is hard to convert.
 
 1. Compress the files, with `gzip` or `zip`.
 
