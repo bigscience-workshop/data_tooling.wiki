@@ -1,0 +1,21 @@
+# BigScience🌸 Datasets Hackathon
+
+Thank you for participating in the BigScience🌸 Datasets hackathon!
+
+## How-to Guide
+
+## How to add a Collection
+
+By default, collections are added as private community raw datasets in the 🤗 Hub, under the `bigscience` namespace.
+
+1. Take an unassigned open issue from the [Collections](https://github.com/orgs/bigscience-workshop/projects/2/views/7).
+
+   The issues are sorted by priority depending on their license, size, among other criteria.
+
+   In each Issue page, you can find detailed information of the collection, such as the identifier (UID) and location.
+
+1. Create a 🤗 Dataset repository: https://huggingface.co/new-dataset
+   - Set Owner: **bigscience**
+   - Set Dataset name: the identifier (UID) of the collection
+   - Select **Private**
+   - Create dataset
