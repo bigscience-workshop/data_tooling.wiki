@@ -54,8 +54,19 @@ By default, collections are added as private community raw datasets in the 🤗 
    - HTML/XML
    - WARC
 
-   If you find another format, [search](https://github.com/bigscience-workshop/data_tooling/issues?q=is%3Aissue+is%3Aopen+label%3A%22data+format%22) (or [create](https://github.com/bigscience-workshop/data_tooling/issues/new?labels=data+format)) an Issue labeled as "data format") to decide whether/how to convert that format. That will be addressed as an optional subsequent step.
-   - PDF: this format is hard to convert.
+   If you find another format:
+   - [Search](https://github.com/bigscience-workshop/data_tooling/issues?q=is%3Aissue+is%3Aopen+label%3A%22data+format%22) (or [create](https://github.com/bigscience-workshop/data_tooling/issues/new?labels=data+format)) an Issue labeled as "data format" to decide whether/how to convert that format. That will be addressed as an optional subsequent step.
+
+   - Make a comment in the "data catalog" collection issue referring the "data format" issue number:
+
+     Replace `<"data format" issue number>` with the corresponding "data format" issue number:
+     ```
+     This dataset format needs being converted:
+     - #<"data format" issue number>
+     ```
+
+   Other formats you may find:
+   - PDF
 
 1. Compress the files, with `gzip` or `zip`.
 
