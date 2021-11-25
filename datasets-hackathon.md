@@ -24,7 +24,7 @@ By default, collections are added as private community raw datasets in the 🤗 
 
 1. Self-assign you to that issue.
 
-   In the Issue page, on the right column, under *Assignees*, click **assign yourself**.
+   In the Issue page, make a comment containing only the keyword `#self-assign`.
 
 1. Create a 🤗 Dataset repository: https://huggingface.co/new-dataset
    - Set Owner: **bigscience**
@@ -37,7 +37,6 @@ By default, collections are added as private community raw datasets in the 🤗 
    Replace `<collection UID>` with the collection identifier.
    ```shell
    git clone https://huggingface.co/datasets/bigscience/<collection UID>
-   cd <collection UID>
    ```
 
 1. Initialize Git LFS in the `<collection UID>` directory:
