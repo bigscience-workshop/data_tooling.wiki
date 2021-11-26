@@ -24,7 +24,10 @@ By default, collections are added as private community raw datasets in the 🤗 
 
 1. Self-assign you to that issue.
 
-   In the Issue page, make a comment containing only the keyword `#self-assign`.
+   In the Issue page, make a comment containing only the keyword:
+   ```
+   #self-assign
+   ```
 
 1. Create a 🤗 Dataset repository: https://huggingface.co/new-dataset
    - Set Owner: **bigscience-catalogue-data**
