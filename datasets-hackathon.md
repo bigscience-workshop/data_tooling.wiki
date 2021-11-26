@@ -4,7 +4,7 @@ Thank you for participating in the BigScience🌸 Datasets hackathon!
 
 ## Setup
 - Create an [account at Hugging Face](https://huggingface.co/login)
-- Request to join the [BigScience Catalogue Data organization](https://huggingface.co/bigscience-catalogue-data)
+- Request to join the [BigScience Catalogue Data](https://huggingface.co/bigscience-catalogue-data) organization
 
 Install:
 - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
