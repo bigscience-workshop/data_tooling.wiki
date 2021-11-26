@@ -14,7 +14,7 @@ Install:
 
 ## How to add a Collection
 
-By default, collections are added as private community raw datasets in the 🤗 Hub, under the `bigscience` namespace.
+By default, collections are added as private community raw datasets in the 🤗 Hub, under the `bigscience-catalogue-data` namespace.
 
 1. Choose an unassigned open issue from [Collections](https://github.com/orgs/bigscience-workshop/projects/2/views/7).
 
@@ -27,7 +27,7 @@ By default, collections are added as private community raw datasets in the 🤗 
    In the Issue page, make a comment containing only the keyword `#self-assign`.
 
 1. Create a 🤗 Dataset repository: https://huggingface.co/new-dataset
-   - Set Owner: **bigscience**
+   - Set Owner: **bigscience-catalogue-data**
    - Set Dataset name: the collection identifier (UID)
    - Select **Private**
    - Create dataset
@@ -36,7 +36,7 @@ By default, collections are added as private community raw datasets in the 🤗 
 
    Replace `<collection UID>` with the collection identifier.
    ```shell
-   git clone https://huggingface.co/datasets/bigscience/<collection UID>
+   git clone https://huggingface.co/datasets/bigscience-catalogue-data/<collection UID>
    ```
 
 1. Initialize Git LFS in the `<collection UID>` directory:
