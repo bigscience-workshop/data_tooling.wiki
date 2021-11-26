@@ -71,6 +71,14 @@ By default, collections are added as private community raw datasets in the 🤗 
    Other formats you may find:
    - PDF
 
+1. If you need help:
+
+   - In the issue page, make a comment containing only the keyword:
+     ```
+     #help
+     ```
+   - Make another comment below, explaining your problem.
+
 1. Compress the files, with `gzip` or `zip`.
 
 1. Commit the files and push:
