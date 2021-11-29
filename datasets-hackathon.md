@@ -79,6 +79,8 @@ By default, collections are added as private community raw datasets in the 🤗 
      ```
    - Make another comment below, explaining your problem.
 
+   If you would like to help others: [list of open issues requiring help](https://github.com/bigscience-workshop/data_tooling/issues?q=is%3Aissue+is%3Aopen+label%3A%22data+catalog%22+label%3A%22help+wanted%22+)
+
 1. Compress the files, with `gzip` or `zip`.
 
 1. Commit the files and push:
