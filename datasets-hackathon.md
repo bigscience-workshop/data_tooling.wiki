@@ -74,11 +74,12 @@ By default, collections are added as private community raw datasets in the 🤗 
 
 1. If you need help:
 
-   - In the issue page, make a comment containing only the keyword:
+   - In the issue page, make a comment explaining your problem.
+
+   - Make another comment below, containing only the keyword:
      ```
      #help
      ```
-   - Make another comment below, explaining your problem.
 
    If you would like to help others: [list of open issues requiring help](https://github.com/bigscience-workshop/data_tooling/issues?q=is%3Aissue+is%3Aopen+label%3A%22data+catalog%22+label%3A%22help+wanted%22+)
 
