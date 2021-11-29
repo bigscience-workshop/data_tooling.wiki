@@ -2,6 +2,12 @@
 
 Thank you for participating in the BigScience🌸 Datasets hackathon!
 
+## Video demo
+
+Watch the video demo:
+
+[![Watch the video](https://img.youtube.com/vi/AoLlgMze-IQ/mqdefault.jpg)](https://youtu.be/AoLlgMze-IQ)
+
 ## Setup
 - [Create](https://huggingface.co/join) an account at Hugging Face and [log in](https://huggingface.co/login)
 - Request to join the [BigScience Catalogue Data](https://huggingface.co/bigscience-catalogue-data) organization
