@@ -36,6 +36,10 @@ By default, collections are added as private community raw datasets in the 🤗 
    #self-assign
    ```
 
+1. Check if the dataset already exists in the 🤗 Hub:
+   - Search for it in the 🤗 Hub: https://huggingface.co/datasets
+   - If it already exists, comment this in the issue page, add the link to the 🤗 Hub dataset and choose another unassigned open issue
+
 1. Create a 🤗 Dataset repository: https://huggingface.co/new-dataset
    - Set Owner: **bigscience-catalogue-data**
    - Set Dataset name: the collection identifier (UID)
