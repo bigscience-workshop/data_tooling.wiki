@@ -19,7 +19,7 @@ Install:
 
 ## How-to Guide
 
-## How to add a Collection
+### How to add a Collection
 
 By default, collections are added as private community raw datasets in the 🤗 Hub, under the `bigscience-catalogue-data` namespace.
 
