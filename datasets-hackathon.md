@@ -95,6 +95,8 @@ By default, collections are added as private community raw datasets in the 🤗 
 
 1. Compress the files, with `gzip` or `zip`.
 
+   If you are compressing each file separately, please use `gzip`, so that the original extension of the file is preserved in the resulting filename (this will help for file format inference).
+
 1. Commit the files and push:
    ```shell
    git add .
